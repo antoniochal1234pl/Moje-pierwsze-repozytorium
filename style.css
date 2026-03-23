@@ -1,0 +1,52 @@
+body{
+    width: 800px;
+    align-self: center;
+}
+.kreska{
+    color: black; 
+    width: 800px;
+}
+img{
+    margin-bottom: 0%;
+}
+div{
+    color: black;
+    text-align: center;
+    font-weight: bold;
+
+}
+.ol{
+    float: left;
+    border: 2px;
+    border-color: black;
+    margin: 20px;
+    border-style: solid;
+}
+.il{
+    float: right;
+    border: 2px;
+    border-color: black;
+     margin: 20px;
+     border-style: solid;
+   
+}
+
+li{
+    text-decoration: underline;
+    text-decoration: overline;
+    display: inline;
+}
+ul{
+    list-style: none;
+}
+a:active{
+    color: forestgreen;
+}
+#footer{
+   color: black; 
+   background-image:url('rzeżucha/rzeżucha/rzezucha-dol.png') ;
+   background-repeat: no-repeat;
+}
+a{
+    color: green;
+}
